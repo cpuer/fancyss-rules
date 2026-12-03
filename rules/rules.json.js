@@ -14,9 +14,9 @@
   },
   "cdn_china": {
     "name": "cdn.txt",
-    "date": "2026-11-15 07:21",
-    "md5": "d83a1cc3ab79ddb83391c91c808967ec",
-    "count": "109785"
+    "date": "2026-12-04 04:16",
+    "md5": "57b29f0b0c5c27665cdab07c3284eb0f",
+    "count": "109688"
   },
   "apple_china": {
     "name": "apple_china.txt",
