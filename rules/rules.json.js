@@ -7,16 +7,16 @@
   },
   "chnroute": {
     "name": "chnroute.txt",
-    "date": "2026-12-22 09:51",
-    "md5": "2150eb9665ee391bcc7169a5ac830227",
-    "count": "4109",
-    "count_ip": "285091813"
+    "date": "2026-12-23 07:56",
+    "md5": "6185b710db7668a266783d3f381509ca",
+    "count": "4111",
+    "count_ip": "285092833"
   },
   "cdn_china": {
     "name": "cdn.txt",
-    "date": "2026-12-21 06:47",
-    "md5": "27236b5ef4e03c7cd1f81984da28bcef",
-    "count": "108000"
+    "date": "2026-12-23 07:56",
+    "md5": "840b3661093783ca4c766eb0e6b31f10",
+    "count": "107952"
   },
   "apple_china": {
     "name": "apple_china.txt",
