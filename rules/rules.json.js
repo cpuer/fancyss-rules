@@ -7,10 +7,10 @@
   },
   "chnroute": {
     "name": "chnroute.txt",
-    "date": "2026-12-30 08:56",
-    "md5": "9a2784b0fbff32a0817a092140864242",
-    "count": "4106",
-    "count_ip": "285230827"
+    "date": "2026-12-31 08:38",
+    "md5": "ba7368d99403871dd70aa4cfa6a4fc76",
+    "count": "4102",
+    "count_ip": "285227251"
   },
   "cdn_china": {
     "name": "cdn.txt",
